@@ -87,7 +87,7 @@ article {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -196,4 +196,141 @@ footer p {
     width: 32px;
     height: 32px;
     display: block;
+}
+
+.info-empresa {
+    text-align: center;
+    margin: 16px 0;
+}
+
+.info-empresa h1 {
+    margin-bottom: 8px;
+}
+
+.info-empresa p {
+    margin: 4px;
+    padding: 0;
+    font-weight: bold;
+}
+
+.grade-contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin-bottom: 32px;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 410px;
+    border: 1px solid var(--cor-destaque1);
+}
+
+.formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label,
+.grupo-radio legend {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.grupo-radio {
+    border: 1px solid var(--cor-destaque1);
+    border-radius: 4px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.grupo-radio div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.grupo-radio label {
+    font-weight: normal;
+}
+
+.grupo-checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.grupo-checkbox label {
+    font-weight: normal;
+}
+
+.formulario-contato input[type="text"],
+.formulario-contato input[type="email"],
+.formulario-contato textarea {
+    padding: 8px;
+    border: 1px solid var(--cor-destaque1);
+    border-radius: 4px;
+    font-family: inherit;
+    color: var(--cor-destaque1);
+}
+
+.botao-enviar {
+    padding: 12px;
+    background-color: var(--cor-primaria);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-enviar:hover {
+    background-color: var(--cor-destaque1);
+}
+
+.funcionarios {
+    text-align: center;
+    padding: 20px 16px;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    margin-bottom: 24px;
+}
+
+.funcionarios h2 {
+    margin-bottom: 16px;
+}
+
+.galeria-funcionarios {
+    display: flex;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.galeria-funcionarios figure {
+    margin: 0;
+}
+
+.galeria-funcionarios img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--cor-destaque1);
+}
+
+.galeria-funcionarios figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
 }
