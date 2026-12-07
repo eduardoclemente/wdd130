@@ -1,3 +1,4 @@
+/*CONFIGURAÇÕES GLOBAIS E VARIÁVEIS (TODAS AS PÁGINAS)*/
 :root {
     --cor-primaria: #055a05;
     /* verde-floresta */
@@ -28,6 +29,22 @@ footer {
     width: 840px;
     margin: 0 auto;
 }
+
+h1,
+h2 {
+    font-family: var(--fonte-titulo);
+    text-align: center;
+    color: var(--cor-primaria);
+}
+
+p,
+section,
+article {
+    margin: 16px 0;
+    padding: 8px;
+}
+
+/* CABEÇALHO E NAVEGAÇÃO (TODAS AS PÁGINAS) */
 
 header {
     display: grid;
@@ -63,19 +80,189 @@ nav a:hover {
     color: #fff;
 }
 
-h1,
-h2 {
-    font-family: var(--fonte-titulo);
-    text-align: center;
-    color: var(--cor-primaria);
+/* RODAPÉ E REDES SOCIAIS (TODAS AS PÁGINAS) */
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-destaque1)
 }
 
-p,
-section,
-article {
-    margin: 16px 0;
-    padding: 8px;
+footer p {
+    text-align: center;
+    margin: 0;
+    font-weight: bold;
 }
+
+.redes-sociais {
+    display: flex;
+    gap: 10px;
+}
+
+.redes-sociais a {
+    text-decoration: none;
+}
+
+.redes-sociais img {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+/* ESTILOS DA PÁGINA INICIAL (Index.html) */
+
+.hero-home {
+    position: relative;
+    width: 100%;
+    margin: 16px 0;
+}
+
+.hero-home img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.hero-msg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(38, 70, 83, 0.9);
+    color: #ffffff;
+    padding: 24px 32px;
+    border-radius: 6px;
+    text-align: center;
+    width: 85%;
+    max-width: 650px;
+}
+
+.hero-msg h1 {
+    color: var(--cor-destaque2);
+    margin-bottom: 10px;
+    font-size: 1.9rem;
+}
+
+.hero-msg p {
+    margin: 8px 0 16px;
+    padding: 0;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-destaque1);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    border: 1px solid var(--cor-destaque1);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: stretch;
+    margin: 24px 0;
+    padding: 0;
+}
+
+.grid-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+.grid-card h2 {
+    font-size: 1.25rem;
+    margin: 12px 12px 6px;
+}
+
+.grid-card p {
+    margin: 0 12px 16px;
+    padding: 0;
+    font-size: 0.95rem;
+}
+
+.newsletter-box {
+    background-color: var(--cor-destaque1);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.newsletter-box h2 {
+    color: var(--cor-destaque2);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.newsletter-box p {
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.newsletter-form label {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.newsletter-form input {
+    padding: 8px;
+    border: 1px solid var(--cor-destaque2);
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.submit-btn {
+    margin-top: 8px;
+    padding: 10px;
+    background-color: var(--cor-secundaria);
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.submit-btn:hover {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+/* ESTILOS DA PÁGINA SOBRE NÓS (sobre.html) */
 
 .hero {
     position: relative;
@@ -168,35 +355,96 @@ article {
     color: var(--cor-destaque1);
 }
 
-footer {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    padding: 12px 16px;
-    background-color: var(--cor-secundaria);
-    color: var(--cor-destaque1)
-}
+/* ESTILOS DA PÁGINA PASSEIOS (passeios.html) */
 
-footer p {
+.trips-cta {
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 6px;
     text-align: center;
+    padding: 24px 16px;
+}
+
+.trips-cta p {
+    margin: 8px 0 12px;
+    padding: 0;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0;
+    padding: 0;
+}
+
+.trip-card {
     margin: 0;
-    font-weight: bold;
+    padding: 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #ffffff;
 }
 
-.redes-sociais {
-    display: flex;
-    gap: 10px;
-}
-
-.redes-sociais a {
-    text-decoration: none;
-}
-
-.redes-sociais img {
-    width: 32px;
-    height: 32px;
+.trip-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
     display: block;
 }
+
+.trip-info {
+    padding: 14px;
+}
+
+.trip-info h2 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.trip-info p {
+    margin: 6px 0;
+    padding: 0;
+    font-size: 0.92rem;
+}
+
+.trips-table-section {
+    padding: 16px 0;
+}
+
+.trips-table-section h2 {
+    margin-bottom: 14px;
+}
+
+.table-responsive {
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+th,
+td {
+    border: 1px solid var(--cor-destaque1);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    font-family: var(--fonte-titulo);
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+/* ESTILOS DA PÁGINA FALE CONOSCO (contato.html) */
 
 .info-empresa {
     text-align: center;
